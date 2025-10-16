@@ -1,0 +1,80 @@
+body {
+    background: #6d5bd0;
+    font-family: 'Segoe UI', 'Meiryo', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    background: #f8f8fc;
+    border-radius: 24px;
+    width: 340px;
+    margin: 40px auto;
+    padding: 32px 24px;
+    box-shadow: 0 8px 32px rgba(80, 60, 180, 0.15);
+}
+.timer-area {
+    text-align: center;
+    margin-bottom: 32px;
+}
+.circle {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: #e5e6f0;
+    margin: 0 auto 16px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.time {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+}
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+.start {
+    background: linear-gradient(90deg, #6d5bd0 60%, #a18aff 100%);
+    color: #fff;
+    border: none;
+    border-radius: 24px;
+    padding: 10px 32px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(80, 60, 180, 0.08);
+}
+.reset {
+    background: #fff;
+    color: #6d5bd0;
+    border: 2px solid #a18aff;
+    border-radius: 24px;
+    padding: 10px 32px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+.progress-area {
+    background: #ececf7;
+    border-radius: 16px;
+    padding: 16px;
+    margin-top: 24px;
+    text-align: center;
+}
+.progress-info {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 8px;
+    font-size: 1.1rem;
+    color: #6d5bd0;
+}
+.sessions {
+    font-weight: bold;
+}
+.focus-time {
+    font-weight: bold;
+}
